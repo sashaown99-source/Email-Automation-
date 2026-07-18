@@ -10,7 +10,7 @@ import os
 import shutil
 
 st.set_page_config(page_title="Sheba Emailer v2", page_icon="📧")
-st.title("📧 Pro Email Automation Tool")
+st.title("📧 Email Automation Tool")
 
 # --- সেকশন ১: লগইন তথ্য ---
 st.sidebar.header("Login Credentials")
